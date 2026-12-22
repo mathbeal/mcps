@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "MCP server — French wingfoil spots, raw data for Claude to reason about"
 requires-python = ">=3.14"
 dependencies = [
-    "fastmcp==3.1.1",
+    "fastmcp==3.4.10",
 ]
 
 [dependency-groups]
